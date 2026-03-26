@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bean & Brew | Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="services-page">
+    <header class="hero services-hero" id="home">
+        <nav class="nav container">
+            <a href="index.html" class="logo">Bean & Brew</a>
+            <button class="menu-toggle" aria-label="Toggle navigation">Menu</button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                  <li><a href="about.html">About</a></li>
+                <li><a href="#services-overview" class="active">Services</a></li>
+                <li><a href="product.html">Products</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero-content container services-hero-content">
+            <div class="service-spark spark-one"></div>
+            <div class="service-spark spark-two"></div>
+            <p class="eyebrow">Coffee Services</p>
+            <h1>Flexible coffee experiences for events, offices, and daily routines</h1>
+            <p class="subtitle">
+                From pop-up brew bars to office coffee support, we build service packages that feel polished,
+                practical, and easy to book.
+            </p>
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="#packages">See Packages</a>
+                <a class="btn btn-ghost" href="#process">How It Works</a>
+            </div> <br><br>
+        </div>
+    </header>
+
+    <main>
+        <section class="services-overview-section container" id="services-overview">
+            <div class="section-heading">
+                <p class="section-tag">What We Offer</p>
+                <h2>Built for gatherings, teams, and regular coffee drinkers</h2>
+            </div>
+
+            <div class="services-grid">
+                <article class="service-card reveal-card">
+                    <div class="service-icon">01</div>
+                    <h3>Event Brew Bar</h3>
+                    <p>Live coffee counters for corporate events, launches, weddings, and private gatherings.</p>
+                </article>
+
+                <article class="service-card reveal-card delay-one">
+                    <div class="service-icon">02</div>
+                    <h3>Office Coffee Setup</h3>
+                    <p>Weekly coffee drops, bean restocks, and beverage planning for small and growing teams.</p>
+                </article>
+
+                <article class="service-card reveal-card delay-two">
+                    <div class="service-icon">03</div>
+                    <h3>Custom Gift Boxes</h3>
+                    <p>Thoughtful coffee gift kits with blends, mugs, notes, and premium add-ons.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="services-package-section" id="packages">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-tag">Packages</p>
+                    <h2>Simple service plans with room to customize</h2>
+                </div>
+
+                <div class="services-package-grid">
+                    <article class="service-package reveal-card">
+                        <h3>Pop-Up Mini</h3>
+                        <p class="service-price">&#8377;4,999</p>
+                        <p>Best for intimate events up to 40 guests with espresso and two signature drinks.</p>
+                    </article>
+
+                    <article class="service-package featured-service reveal-card delay-one">
+                        <h3>Office Flow</h3>
+                        <p class="service-price">&#8377;12,500</p>
+                        <p>Perfect for recurring office coffee service with beans, brew tools, and support.</p>
+                    </article>
+
+                    <article class="service-package reveal-card delay-two">
+                        <h3>Celebration Bar</h3>
+                        <p class="service-price">&#8377;18,900</p>
+                        <p>Ideal for weddings and large events with menu planning, setup, and service staff.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="services-process-section container" id="process">
+            <div class="section-heading">
+                <p class="section-tag">Process</p>
+                <h2>How we make service feel easy</h2>
+            </div>
+
+            <div class="process-line">
+                <article class="process-step reveal-card">
+                    <span class="timeline-year">Step 1</span>
+                    <div>
+                        <h3>Tell us the occasion</h3>
+                        <p>We learn your guest count, setting, timing, and what kind of coffee experience you want.</p>
+                    </div>
+                </article>
+
+                <article class="process-step reveal-card delay-one">
+                    <span class="timeline-year">Step 2</span>
+                    <div>
+                        <h3>We shape the menu</h3>
+                        <p>Our team suggests a service plan, drinks, and setup style that fits your event or team.</p>
+                    </div>
+                </article>
+
+                <article class="process-step reveal-card delay-two">
+                    <span class="timeline-year">Step 3</span>
+                    <div>
+                        <h3>We handle the brew</h3>
+                        <p>On the day, we set up, serve smoothly, and leave the experience warm and organized.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="contact">
+        <div class="container footer-grid">
+            <div>
+                <h2>Book a Coffee Service</h2>
+                <p>Tell us your date, audience size, and service goal. We will help shape the right setup.</p>
+                <a href="#home" class="back-to-top">Back to top</a>
+            </div>
+
+            <div class="about-footer-card reveal-card">
+                <h3>Need a custom setup?</h3>
+                <p>We can build event menus, recurring office plans, and curated coffee gifting around your needs.</p>
+                <a class="btn btn-primary" href="about.html">Learn Our Story</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="services.js"></script>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bean & Brew | Products</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="ecommerce.css">
+</head>
+
+<body>
+    <header class="page-header">
+        <nav class="nav container">
+            <a href="index.html" class="logo">Bean & Brew</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="product.html" class="active">Products</a></li>
+                <li><a href="checkout.html">Checkout</a></li>
+                <li><a href="admin-login.html">Admin</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container content-wrap">
+        <section>
+            <h1>Our Coffee Products</h1>
+            <p class="lead">Choose your favorites and add them to cart.</p>
+
+            <div id="admin-products-section" class="admin-products-section hidden">
+                <h2>Admin Added Products</h2>
+                <p class="lead">Fresh products added from the admin dashboard.</p>
+                <div id="admin-products" class="product-grid"></div>
+            </div>
+
+            <div class="product-grid">
+                <article class="product-card">
+                    <img class="product-image" src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=700&q=80" alt="Caramel latte cup">
+                    <h2>Caramel Latte</h2>
+                    <p>Sweet caramel with silky espresso milk blend.</p>
+                    <p class="price">&#8377;4.90</p>
+                    <div class="actions">
+                        <input type="number" min="1" value="1" class="qty-input" id="qty-latte">
+                        <button class="btn add-cart" data-id="latte" data-name="Caramel Latte" data-price="4.9" data-qty="#qty-latte">Add to Cart</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <img class="product-image" src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=700&q=80" alt="Mocha coffee in mug">
+                    <h2>Mocha Classic</h2>
+                    <p>Chocolate notes with signature espresso roast.</p>
+                    <p class="price">&#8377;5.20</p>
+                    <div class="actions">
+                        <input type="number" min="1" value="1" class="qty-input" id="qty-mocha">
+                        <button class="btn add-cart" data-id="mocha" data-name="Mocha Classic" data-price="5.2" data-qty="#qty-mocha">Add to Cart</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <img class="product-image" src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=80" alt="Cold brew coffee with ice">
+                    <h2>Cold Brew</h2>
+                    <p>Slow-steeped and smooth with bold body.</p>
+                    <p class="price">&#8377;4.40</p>
+                    <div class="actions">
+                        <input type="number" min="1" value="1" class="qty-input" id="qty-coldbrew">
+                        <button class="btn add-cart" data-id="coldbrew" data-name="Cold Brew" data-price="4.4" data-qty="#qty-coldbrew">Add to Cart</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <img class="product-image" src="https://images.unsplash.com/photo-1521302200778-33500795e128?auto=format&fit=crop&w=700&q=80" alt="Hazelnut cappuccino with foam">
+                    <h2>Hazelnut Cappuccino</h2>
+                    <p>Nutty flavor and creamy milk foam top.</p>
+                    <p class="price">&#8377;5.60</p>
+                    <div class="actions">
+                        <input type="number" min="1" value="1" class="qty-input" id="qty-hazelnut">
+                        <button class="btn add-cart" data-id="hazelnut" data-name="Hazelnut Cappuccino" data-price="5.6" data-qty="#qty-hazelnut">Add to Cart</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <img class="product-image" src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=700&q=80" alt="Vanilla frappe drink">
+                    <h2>Vanilla Frappe</h2>
+                    <p>Chilled blended coffee with vanilla cream.</p>
+                    <p class="price">&#8377;5.90</p>
+                    <div class="actions">
+                        <input type="number" min="1" value="1" class="qty-input" id="qty-vanilla">
+                        <button class="btn add-cart" data-id="vanilla" data-name="Vanilla Frappe" data-price="5.9" data-qty="#qty-vanilla">Add to Cart</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <img class="product-image" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=80" alt="Espresso shot and beans">
+                    <h2>Double Espresso</h2>
+                    <p>Strong roast, double shot, rich crema top.</p>
+                    <p class="price">&#8377;3.80</p>
+                    <div class="actions">
+                        <input type="number" min="1" value="1" class="qty-input" id="qty-espresso">
+                        <button class="btn add-cart" data-id="espresso" data-name="Double Espresso" data-price="3.8" data-qty="#qty-espresso">Add to Cart</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <img class="product-image" src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=700&q=80" alt="Iced caramel macchiato">
+                    <h2>Iced Caramel Macchiato</h2>
+                    <p>Layered milk, espresso, and caramel drizzle.</p>
+                    <p class="price">&#8377;5.40</p>
+                    <div class="actions">
+                        <input type="number" min="1" value="1" class="qty-input" id="qty-macchiato">
+                        <button class="btn add-cart" data-id="macchiato" data-name="Iced Caramel Macchiato" data-price="5.4" data-qty="#qty-macchiato">Add to Cart</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <img class="product-image" src="https://images.unsplash.com/photo-1497636577773-f1231844b336?auto=format&fit=crop&w=700&q=80" alt="Cinnamon flat white">
+                    <h2>Cinnamon Flat White</h2>
+                    <p>Micro-foam milk with warm cinnamon finish.</p>
+                    <p class="price">&#8377;5.10</p>
+                    <div class="actions">
+                        <input type="number" min="1" value="1" class="qty-input" id="qty-flatwhite">
+                        <button class="btn add-cart" data-id="flatwhite" data-name="Cinnamon Flat White" data-price="5.1" data-qty="#qty-flatwhite">Add to Cart</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <aside class="cart-box">
+            <h2>Cart</h2>
+            <ul id="cart-items" class="cart-items"></ul>
+            <p class="total">Total: <strong id="cart-total">&#8377;0.00</strong></p>
+            <p id="cart-message" class="info-msg"></p>
+            <a href="checkout.html" class="btn checkout-btn">Proceed to Payment</a>
+            <button id="clear-cart" class="btn btn-secondary" type="button">Clear Cart</button>
+        </aside>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container site-footer-grid">
+            <div class="footer-brand">
+                <h2>Bean & Brew</h2>
+                <p>Small-batch coffee, warm service, and quick online ordering for every kind of coffee day.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="checkout.html">Checkout</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Visit & Contact</h3>
+                <p>12 Bean Street, Brew City</p>
+                <p>Open Daily: 7:00 AM - 9:00 PM</p>
+                <a href="mailto:hello@beanandbrew.com">hello@beanandbrew.com</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="ecommerce.js"></script>
+    <script src="product.js"></script>
+</body>
+
+</html>

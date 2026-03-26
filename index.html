@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hot Coffee</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero" id="home">
+        <nav class="nav container">
+            <a href="#home" class="logo">Bean & Brew</a>
+            <button class="menu-toggle" aria-label="Toggle navigation">Menu</button>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="product.html">Products</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero-content container">
+            <p class="eyebrow">Freshly Brewed Everyday</p>
+            <h1>Craft Coffee That Starts Your Day Right</h1>
+            <p class="subtitle">
+                Small-batch roasted beans, creamy lattes, and cozy vibes in every cup.
+            </p>
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="product.html">Shop Products</a>
+                <a class="btn btn-ghost" href="#contact">Quick Order</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="menu-section container" id="menu">
+            <h2>Popular Picks</h2>
+            <div class="cards">
+                <article class="card">
+                    <h3>Caramel Latte</h3>
+                    <p>Espresso, milk, and house caramel syrup.</p>
+                    <span>₹4.90</span>
+                </article>
+                <article class="card">
+                    <h3>Mocha Classic</h3>
+                    <p>Dark chocolate and espresso with silky foam.</p>
+                    <span>₹5.20</span>
+                </article>
+                <article class="card">
+                    <h3>Cold Brew</h3>
+                    <p>18-hour steeped coffee with a smooth finish.</p>
+                    <span>₹4.40</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="pricing-section container" id="pricing">
+            <h2>Simple Pricing</h2>
+            <div class="pricing-grid">
+                <article class="price-card">
+                    <h3>Starter</h3>
+                    <p class="price">₹12<span>/week</span></p>
+                    <p>5 handcrafted drinks + pastry combo.</p>
+                </article>
+                <article class="price-card featured">
+                    <h3>Barista Box</h3>
+                    <p class="price">₹28<span>/week</span></p>
+                    <p>12 drinks + member-only seasonal menu.</p>
+                </article>
+                <article class="price-card">
+                    <h3>Office Brew</h3>
+                    <p class="price">₹59<span>/week</span></p>
+                    <p>30 drinks for teams with delivery support.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="about-section" id="about">
+            <div class="container about-grid">
+                <div>
+                    <h2>Why People Love Us</h2>
+                    <p>
+                        We source quality beans and roast in small batches to keep flavors rich and balanced.
+                        Every cup is made fresh by trained baristas who care about consistency.
+                    </p>
+                </div>
+                <div class="stats">
+                    <div><strong>8+</strong><span>Years Brewing</span></div>
+                    <div><strong>35k</strong><span>Happy Customers</span></div>
+                    <div><strong>12</strong><span>Signature Drinks</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonial-section container" id="testimonials">
+            <h2>What Customers Say</h2>
+            <div class="testimonial-grid">
+                <blockquote>
+                    "Best flat white in the city. Smooth, rich, and always consistent."
+                    <cite>- Riya S.</cite>
+                </blockquote>
+                <blockquote>
+                    "The caramel latte is addictive. Friendly staff and fast service too."
+                    <cite>- Amit K.</cite>
+                </blockquote>
+            </div>
+        </section>
+
+        <section class="gallery-section container" id="gallery">
+            <h2>Coffee Moments</h2>
+            <div class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=600&q=80" alt="Coffee cup with latte art">
+                <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=600&q=80" alt="Pouring hot coffee">
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=600&q=80" alt="Fresh coffee beans">
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="contact">
+        <div class="container footer-grid">
+            <div>
+                <h2>Visit Bean & Brew</h2>
+                <p>12 Bean Street, Brew City | Open Daily: 7:00 AM - 9:00 PM</p>
+                <a href="#home" class="back-to-top">Back to top</a>
+            </div>
+
+            <form class="order-form" id="order-form">
+                <h3>Quick Order</h3>
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" required>
+
+                <label for="drink">Drink</label>
+                <select id="drink" name="drink" required>
+                    <option value="">Select a drink</option>
+                    <option>Caramel Latte</option>
+                    <option>Mocha Classic</option>
+                    <option>Cold Brew</option>
+                </select>
+
+                <label for="qty">Quantity</label>
+                <input id="qty" name="qty" type="number" min="1" max="20" value="1" required>
+
+                <button type="submit" class="btn btn-primary">Place Order</button>
+                <a class="btn btn-ghost full-shop-btn" href="product.html">Go to Full Shop</a>
+                <p id="form-message" class="form-message" aria-live="polite"></p>
+            </form>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

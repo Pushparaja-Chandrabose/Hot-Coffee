@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hot Coffee | Admin Login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="ecommerce.css">
+</head>
+<body>
+    <header class="page-header">
+        <nav class="nav container">
+            <a href="index.html" class="logo">Bean & Brew</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="product.html">Products</a></li>
+                <li><a href="checkout.html">Checkout</a></li>
+                <li><a href="admin-login.html" class="active">Admin</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container login-wrap">
+        <section class="login-card">
+            <h1>Admin Login</h1>
+            <p class="lead">Only admin can access dashboard and delivery records.</p>
+
+            <form id="admin-login-form" class="payment-form">
+                <label for="admin-email">Admin Email</label>
+                <input id="admin-email" name="adminEmail" type="email" required>
+
+                <label for="admin-password">Password</label>
+                <input id="admin-password" name="adminPassword" type="password" required>
+
+                <button class="btn checkout-btn" type="submit">Login</button>
+                <p id="admin-login-message" class="info-msg" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container site-footer-grid">
+            <div class="footer-brand">
+                <h2>Bean & Brew</h2>
+                <p>Fresh coffee storefront for customers, with a simple admin space for daily operations.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="product.html">Products</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <p>12 Bean Street, Brew City</p>
+                <p>Open Daily: 7:00 AM - 9:00 PM</p>
+                <a href="mailto:hello@beanandbrew.com">hello@beanandbrew.com</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="ecommerce.js"></script>
+    <script src="admin-auth.js"></script>
+    <script src="admin-login.js"></script>
+</body>
+</html>

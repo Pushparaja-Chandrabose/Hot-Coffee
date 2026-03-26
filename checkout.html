@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bean & Brew | Payment</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="ecommerce.css">
+</head>
+<body>
+    <header class="page-header">
+        <nav class="nav container">
+            <a href="index.html" class="logo">Bean & Brew</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="product.html">Products</a></li>
+                <li><a href="checkout.html" class="active">Checkout</a></li>
+                <li><a href="admin-login.html">Admin</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container content-wrap checkout-layout">
+        <section class="checkout-box">
+            <h1>Payment</h1>
+            <p class="lead">Complete your order securely.</p>
+
+            <form id="payment-form" class="payment-form">
+                <label for="customer-name">Full Name</label>
+                <input id="customer-name" name="customerName" type="text" required>
+
+                <label for="customer-email">Email</label>
+                <input id="customer-email" name="customerEmail" type="email" required>
+
+                <label for="customer-phone">Phone</label>
+                <input id="customer-phone" name="customerPhone" type="tel" maxlength="15" required>
+
+                <label for="delivery-address">Delivery Address</label>
+                <input id="delivery-address" name="deliveryAddress" type="text" required>
+
+                <label for="delivery-city">City</label>
+                <input id="delivery-city" name="deliveryCity" type="text" required>
+
+                <label for="delivery-pincode">Pincode</label>
+                <input id="delivery-pincode" name="deliveryPincode" type="text" maxlength="10" required>
+
+                <label for="payment-method">Payment Method</label>
+                <select id="payment-method" name="paymentMethod" required>
+                    <option value="card">Card</option>
+                    <option value="upi">UPI</option>
+                    <option value="cod">Cash on Delivery</option>
+                </select>
+
+                <div id="card-fields">
+                    <label for="card-number">Card Number</label>
+                    <input id="card-number" name="cardNumber" type="text" maxlength="19" placeholder="1234 5678 9012 3456">
+
+                    <label for="card-expiry">Expiry (MM/YY)</label>
+                    <input id="card-expiry" name="cardExpiry" type="text" maxlength="5" placeholder="08/29">
+
+                    <label for="card-cvv">CVV</label>
+                    <input id="card-cvv" name="cardCvv" type="password" maxlength="4" placeholder="123">
+                </div>
+
+                <div id="upi-fields" class="hidden">
+                    <label for="upi-id">UPI ID</label>
+                    <input id="upi-id" name="upiId" type="text" placeholder="name@bank">
+                </div>
+
+                <button type="submit" class="btn checkout-btn">Pay Now</button>
+                <p id="payment-message" class="info-msg" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <aside class="cart-box">
+            <h2>Order Summary</h2>
+            <ul id="checkout-items" class="cart-items"></ul>
+            <p>Subtotal: <strong id="subtotal">&#8377;0.00</strong></p>
+            <p>Tax (8%): <strong id="tax">&#8377;0.00</strong></p>
+            <p class="total">Grand Total: <strong id="grand-total">&#8377;0.00</strong></p>
+            <a href="product.html" class="btn btn-secondary">Back to Products</a>
+        </aside>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container site-footer-grid">
+            <div class="footer-brand">
+                <h2>Bean & Brew</h2>
+                <p>Fresh coffee, secure checkout, and a smooth ordering experience from cart to cup.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="product.html">Products</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="admin-login.html">Admin</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Need Help?</h3>
+                <p>Questions about delivery or payment?</p>
+                <p>Open Daily: 7:00 AM - 9:00 PM</p>
+                <a href="mailto:support@beanandbrew.com">support@beanandbrew.com</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="ecommerce.js"></script>
+    <script src="checkout.js"></script>
+</body>
+</html>
